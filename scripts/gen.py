@@ -34,14 +34,14 @@ PROJECTS = [  # public repos: linked cards under ~/projects
     dict(slug="questlog", tag="rust", lang="Rust", color="#dea584",
          desc="A todo manager that turns tasks into quests. Earn XP, level up. Local JSON, no cloud.",
          note="desktop app"),
+    dict(slug="stockd", tag="self-hosted", lang="Go · TypeScript", color="#00add8",
+         desc="Shared shopping lists and household stock. Mobile-first, one Go binary, runs on a Raspberry Pi.",
+         note="ghcr.io image"),
 ]
 
 WIP = [  # private repos: unlinked teaser cards under ~/wip
     dict(slug="skytale", tag="coming soon", lang="Rust", color="#dea584",
          desc="A password manager for AI agents. Agents can find, use and request secrets but never see the values.",
-         note="private · building"),
-    dict(slug="stockd", tag="coming soon", lang="TypeScript", color="#3178c6",
-         desc="Bring-like shopping list app that runs in Docker and Kubernetes. Mobile-first, in the browser.",
          note="private · building"),
 ]
 

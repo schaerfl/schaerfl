@@ -25,6 +25,7 @@
 <p align="center">
   <a href="https://github.com/schaerfl/unifi-os-server-docker"><img src="assets/project-unifi-os-server-docker.svg" width="49%" alt="unifi-os-server-docker"/></a>
   <a href="https://github.com/schaerfl/questlog"><img src="assets/project-questlog.svg" width="49%" alt="questlog"/></a>
+  <a href="https://github.com/schaerfl/stockd"><img src="assets/project-stockd.svg" width="49%" alt="stockd"/></a>
 </p>
 
 ---
@@ -33,7 +34,6 @@
 
 <p align="center">
   <img src="assets/wip-skytale.svg" width="49%" alt="skytale: coming soon"/>
-  <img src="assets/wip-stockd.svg" width="49%" alt="stockd: coming soon"/>
 </p>
 
 ---
