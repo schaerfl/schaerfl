@@ -27,19 +27,22 @@ NEOFETCH = [
     ("timezone", "UTC+01:00"),
 ]
 
-PROJECTS = [
-    dict(slug="stockd", tag="self-hosted", lang="TypeScript", color="#3178c6",
-         desc="Bring-like shopping list app that runs in Docker and Kubernetes. Mobile-first, in the browser.",
-         note="react · bun"),
+PROJECTS = [  # public repos: linked cards under ~/projects
     dict(slug="unifi-os-server-docker", tag="docker", lang="Shell", color="#89e051",
          desc="UniFi OS Server as a multi-arch Docker container, built from the official Ubiquiti installer.",
          note="ghcr.io image"),
     dict(slug="questlog", tag="rust", lang="Rust", color="#dea584",
          desc="A todo manager that turns tasks into quests. Earn XP, level up. Local JSON, no cloud.",
          note="desktop app"),
-    dict(slug="claude-marketplace", tag="plugins", lang="Markdown", color="#8b949e",
-         desc="My Claude Code plugin marketplace: orchestrator, grilling, penpot, infradeck and more.",
-         note="/plugin install"),
+]
+
+WIP = [  # private repos: unlinked teaser cards under ~/wip
+    dict(slug="skytale", tag="coming soon", lang="Rust", color="#dea584",
+         desc="A password manager for AI agents. Agents can find, use and request secrets but never see the values.",
+         note="private · building"),
+    dict(slug="stockd", tag="coming soon", lang="TypeScript", color="#3178c6",
+         desc="Bring-like shopping list app that runs in Docker and Kubernetes. Mobile-first, in the browser.",
+         note="private · building"),
 ]
 
 # ── THEME ───────────────────────────────────────────────────────────────────
@@ -195,7 +198,7 @@ def wrap(text, width):
     return lines + [cur]
 
 
-def card(p):
+def card(p, folder="projects"):
     w, h = 420, 140
     desc = "".join(f'<text x="18" y="{82 + i * 15}" font-size="11" class="m">{escape(l)}</text>'
                    for i, l in enumerate(wrap(p["desc"], 54)[:3]))
@@ -209,15 +212,19 @@ def card(p):
 <text x="{w - 18}" y="{h - 13}" font-size="10" text-anchor="end" class="d">{escape(p["note"])}</text>
 {desc}
 '''
-    return window(w, h, f"~/projects/{name}", body, right=p["tag"])
+    return window(w, h, f"~/{folder}/{name}", body, right=p["tag"])
 
 
 def main():
     OUT.mkdir(exist_ok=True)
+    for old in OUT.glob("*.svg"):  # drop cards for removed projects
+        old.unlink()
     (OUT / "hero.svg").write_text(hero())
     (OUT / "about.svg").write_text(about())
     for p in PROJECTS:
         (OUT / f"project-{p['slug']}.svg").write_text(card(p))
+    for p in WIP:
+        (OUT / f"wip-{p['slug']}.svg").write_text(card(p, "wip"))
     print("wrote", ", ".join(sorted(f.name for f in OUT.glob("*.svg"))))
 
 

@@ -5,6 +5,7 @@
 <p align="center">
   <a href="#about"><img src="https://img.shields.io/badge/~/about-161b22?style=for-the-badge&logo=gnubash&logoColor=ff7eb6"/></a>
   <a href="#projects"><img src="https://img.shields.io/badge/~/projects-161b22?style=for-the-badge&logo=files&logoColor=7ee787"/></a>
+  <a href="#wip"><img src="https://img.shields.io/badge/~/wip-161b22?style=for-the-badge&logo=githubactions&logoColor=7ee787"/></a>
   <a href="#stack"><img src="https://img.shields.io/badge/~/stack-161b22?style=for-the-badge&logo=stackshare&logoColor=ff7eb6"/></a>
   <img src="https://komarev.com/ghpvc/?username=schaerfl&style=for-the-badge&color=161b22&label=VISITORS"/>
 </p>
@@ -22,10 +23,17 @@
 ## `~/projects`
 
 <p align="center">
-  <a href="https://github.com/schaerfl/stockd"><img src="assets/project-stockd.svg" width="49%" alt="stockd"/></a>
   <a href="https://github.com/schaerfl/unifi-os-server-docker"><img src="assets/project-unifi-os-server-docker.svg" width="49%" alt="unifi-os-server-docker"/></a>
   <a href="https://github.com/schaerfl/questlog"><img src="assets/project-questlog.svg" width="49%" alt="questlog"/></a>
-  <a href="https://github.com/schaerfl/claude-marketplace"><img src="assets/project-claude-marketplace.svg" width="49%" alt="claude-marketplace"/></a>
+</p>
+
+---
+
+## `~/wip`
+
+<p align="center">
+  <img src="assets/wip-skytale.svg" width="49%" alt="skytale: coming soon"/>
+  <img src="assets/wip-stockd.svg" width="49%" alt="stockd: coming soon"/>
 </p>
 
 ---
